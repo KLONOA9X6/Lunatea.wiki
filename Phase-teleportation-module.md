@@ -1,13 +1,11 @@
+该模块可以将玩家传送到指定的位置。
 
+## **合成**
 
-This module can teleport you to a predetermined location.
+不幸的是，由于缺少某种物品，该模块暂时无法合成。
 
-## **BUILD**
+## 使用方法
 
-Unfortunately, although I had exported the module, I was unable to synthesize it due to the lack of some part.
-
-## USAGE
-
-Drop this module to someplace you want to teleport to. If you did it, the module screen will turn green. When you want to teleport to that location, just put the module to your deputy hand, and right click mouse. If all goes well, you'll be teleported to that location in three seconds.
+将该模块丢到你想要传送到的位置，如果一切正常，模块的屏幕将会转换为绿色，此时模块会记录当前的坐标并锁定，无法更改。需要传送时，将模块置于副手，然后单击鼠标右键，若一切顺利，模块会将你传送到设定的坐标。
 
 *The item icons are come from game "Cave Story" ©Nicalis/Studio Pixel*

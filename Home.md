@@ -1,5 +1,5 @@
-Welcome to the Luatea wiki!
+欢迎来到Luatea wiki！
 
-> Here are all aspects of Luatea.
+> 这里有着有关Luatea的方方面面。
 
-* [About Phase Teleportation Module](https://github.com/KLONOA9X6/phase_teleportation_module/wiki/Phase-teleportation-module)
+* [相位折跃模块](https://github.com/KLONOA9X6/Luatea/wiki/Phase-teleportation-module)
