@@ -13,7 +13,7 @@
 ### 唱片
 
 * [Rick Astley - Never Gonna Give You Up](https://github.com/KLONOA9X6/Luatea/wiki/Never-Gonna-Give-You-Up)
-* Priamill(From Klonoa:Empire of Dreams)
+* [Priamill(From Klonoa:Empire of Dreams)](https://github.com/KLONOA9X6/Luatea/wiki/Vision-of-Priamill)
 * 天谷大輔 - Moonsong
 * Nocturne No. 15 in F Minor, Op. 55, No. 1
 * 渡辺量 - Magic Spear I
