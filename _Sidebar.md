@@ -11,7 +11,7 @@
 * [Rick Astley - Never Gonna Give You Up](https://github.com/KLONOA9X6/Lunatea/wiki/Never-Gonna-Give-You-Up)
 * [Priamill(From Klonoa:Empire of Dreams)](https://github.com/KLONOA9X6/Lunatea/wiki/Vision-of-Priamill)
 * [天谷大輔 - Moonsong](https://github.com/KLONOA9X6/Lunatea/wiki/Moonsong)
-* Nocturne No. 15 in F Minor, Op. 55, No. 1
+* [Nocturne No. 15 in F Minor, Op. 55, No. 1](https://github.com/KLONOA9X6/Lunatea/wiki/Nocturne-No.-15-in-F-Minor,-Op.-55,-No.-1)
 * 渡辺量 - Magic Spear I
 
 ## [资料查询](https://github.com/KLONOA9X6/Lunatea/wiki#%E8%B5%84%E6%96%99%E6%9F%A5%E8%AF%A2)
