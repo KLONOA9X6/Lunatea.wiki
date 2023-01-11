@@ -14,6 +14,7 @@
 * [Nocturne No. 15 in F Minor, Op. 55, No. 1](https://github.com/KLONOA9X6/Lunatea/wiki/Nocturne-No.-15-in-F-Minor,-Op.-55,-No.-1)
 * [渡辺量 - Magic Spear I](https://github.com/KLONOA9X6/Lunatea/wiki/Magic-Spear-I)
 * Jose Pavli - King's Court
+* 成田朋子 - Staffroll
 
 ## [资料查询](https://github.com/KLONOA9X6/Lunatea/wiki#%E8%B5%84%E6%96%99%E6%9F%A5%E8%AF%A2)
 
