@@ -43,5 +43,6 @@
 * [《在末地找到的一个有关凋零的研究》（末路之地探险团 著）](https://github.com/KLONOA9X6/Lunatea/wiki/A-study-of-withering-found-at-the-end)
 * [《一个奇怪的档案的手抄本》（流浪商人 著）](https://github.com/KLONOA9X6/Lunatea/wiki/A-transcript-of-a-strange-file)
 * [《来自远古城市附近的字条手抄本》（流浪商人 著）](https://github.com/KLONOA9X6/Lunatea/wiki/A-handwritten-note-from-near-an-ancient-city)
+* [《流商莱斯特的日记》](https://github.com/KLONOA9X6/Lunatea/wiki/A-diary-of-Rester)
 
 *有关本服务器的详细信息，请访问[这里](https://play.mcmod.cn/sv20186593.html)*

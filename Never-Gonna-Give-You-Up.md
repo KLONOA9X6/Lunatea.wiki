@@ -16,8 +16,6 @@
 
 收录专辑： 《Whenever You Need Somebody》
 
-唱片获取方式：沙石镇驿站老板
-
 ## 在Lunatea对这个唱片的描述
 
 一个很旧的唱片

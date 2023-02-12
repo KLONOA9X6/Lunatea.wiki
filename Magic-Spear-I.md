@@ -14,8 +14,6 @@
 
 收录专辑： 《ACE COMBAT7:SKIES UNKNOWN ORIGINAL SOUNDTRACK》
 
-唱片获取方式：某个玩家领地里的制图师
-
 ## 在Lunatea对这个唱片的描述
 
 一个很旧的唱片

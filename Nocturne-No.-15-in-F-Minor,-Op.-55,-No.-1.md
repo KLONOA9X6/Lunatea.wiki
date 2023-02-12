@@ -16,8 +16,6 @@
 
 收录专辑： 《The Chopin Collection: The Nocturnes》
 
-唱片获取方式：流浪商人
-
 ## 在Lunatea对这个唱片的描述
 
 一个很旧的唱片，上面写着“赛博”什么的“77”
