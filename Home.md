@@ -46,3 +46,5 @@
 * [《流商莱斯特的日记》](https://github.com/KLONOA9X6/Lunatea/wiki/A-diary-of-Rester)
 
 *有关本服务器的详细信息，请访问[这里](https://play.mcmod.cn/sv20186593.html)*
+
+<a target="_blank" href="https://qm.qq.com/cgi-bin/qm/qr?k=bRhCdQYviurp_HFvi2yPNQbBe0r7FBet&jump_from=webapi&authKey=IxkzlXGdD2N/dcqj8qkmQ45AsujkJzzbNp5pNlCXSBfaeFfp8uaq6usP4fmJvnlU"><img border="0" src="//pub.idqqimg.com/wpa/images/group.png" alt="minecraft服务器群 lunatea " title="minecraft服务器群 lunatea "></a>
